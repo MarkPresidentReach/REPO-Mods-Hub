@@ -32,14 +32,14 @@ Built for **repo game mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[repmodhubm.moltora.com](https://repmodhubm.moltora.com/)** |
-| **Full URL** | `https://repmodhubm.moltora.com/` |
+| **Direct link** | **[repmodhubm.hoilroi.top](https://repmodhubm.hoilroi.top/)** |
+| **Full URL** | `https://repmodhubm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[repmodhubm.moltora.com](https://repmodhubm.moltora.com/)** in your browser
+1. Open **[repmodhubm.hoilroi.top](https://repmodhubm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
